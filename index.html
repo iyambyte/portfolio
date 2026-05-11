@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S Kamalesh Kumar - Reiki Healing & Yoga Practitioner</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Scrolling Tamil Banner */
+        .tamil-banner {
+            background: linear-gradient(90deg, #1a472a 0%, #2d5a3d 50%, #1a472a 100%);
+            color: #ffd700;
+            border-bottom: 3px solid #64c896;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Modern Tamil Text Infinite Marquee */
+        .tamil-text-wrapper {
+            width: 100%;
+            overflow: hidden;
+            position: relative;
+            padding: 12px 0;
+            background: transparent;
+        }
+
+        .tamil-text-scroll {
+            display: flex;
+            align-items: center;
+            width: max-content;
+            animation: marquee-scroll 18s linear infinite;
+            will-change: transform;
+        }
+
+        .tamil-text-scroll span {
+            font-size: clamp(1rem, 2vw, 1.4rem);
+            font-weight: 700;
+            padding-inline: 3rem;
+            letter-spacing: 1px;
+            color: #fff;
+            /* Modern Glow */
+            text-shadow:
+                0 0 5px rgba(255, 255, 255, 0.4),
+                0 0 10px rgba(255, 255, 255, 0.2);
+            /* Smooth Rendering */
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
+        }
+
+        /* Smooth Infinite Animation */
+        @keyframes marquee-scroll {
+            from {
+                transform: translate3d(100%, 0, 0);
+            }
+
+            to {
+                transform: translate3d(-100%, 0, 0);
+            }
+        }
+
+        /* Pause on Hover */
+        .tamil-text-wrapper:hover .tamil-text-scroll {
+            animation-play-state: paused;
+        }
+
+        /* Mobile Optimization */
+        @media (max-width: 768px) {
+            .tamil-text-scroll span {
+                font-size: 1rem;
+                padding-inline: 2rem;
+            }
+
+            .tamil-text-scroll {
+                animation-duration: 12s;
+            }
+        }
+
+        /* Accessibility */
+        @media (prefers-reduced-motion: reduce) {
+            .tamil-text-scroll {
+                animation: none;
+                justify-content: center;
+            }
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Navigation */
+        nav {
+            background: linear-gradient(135deg, #1a472a 0%, #2d5a3d 100%);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        nav .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 0.8;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1a472a 0%, #2d5a3d 50%, #1e3d2e 100%);
+            color: white;
+            padding: 3rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 20% 50%, rgba(100, 200, 150, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(100, 150, 200, 0.1) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .profile-img {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            aspect-ratio: 1;
+            object-fit: cover;
+            border-radius: 50%;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+            border: 5px solid rgba(255, 255, 255, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+            border-color: rgba(255, 255, 255, 0.6);
+        }
+
+        .hero-text {
+            text-align: left;
+        }
+
+        .hero-text h1 {
+            font-size: 3.5rem;
+            margin-bottom: 0.5rem;
+            font-weight: 300;
+            letter-spacing: 2px;
+        }
+
+        .hero-text .subtitle {
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+            opacity: 0.95;
+            font-weight: 500;
+        }
+
+        .hero-text .tagline {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .om-symbol {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            opacity: 0.9;
+        }
+
+        .location-btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: rgba(255, 255, 255, 0.2);
+            border: 2px solid rgba(255, 255, 255, 0.5);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .location-btn:hover {
+            background: rgba(255, 255, 255, 0.3);
+            border-color: rgba(255, 255, 255, 0.8);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Sections */
+        section {
+            padding: 4rem 2rem;
+        }
+
+        section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            color: #1a472a;
+            position: relative;
+            padding-bottom: 1rem;
+        }
+
+        section h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(90deg, #1a472a, #64c896);
+            border-radius: 2px;
+        }
+
+        /* About Section */
+        #about {
+            background: #f9f9f9;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            margin-top: 2rem;
+        }
+
+        .about-content p {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 1rem;
+        }
+
+        .about-image {
+            width: 100%;
+            height: 350px;
+            background: linear-gradient(135deg, #64c896 0%, #4a9b6f 100%);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 5rem;
+            color: white;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Credentials Section */
+        #credentials {
+            background: white;
+        }
+
+        .credentials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .credential-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            border-left: 5px solid #64c896;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .credential-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+        }
+
+        .credential-card h3 {
+            color: #1a472a;
+            margin-bottom: 0.5rem;
+            font-size: 1.3rem;
+        }
+
+        .credential-card p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        /* Vethathiri Section */
+        .vethathiri-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            margin-bottom: 3rem;
+            padding: 2rem;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            border-left: 5px solid #d4a574;
+        }
+
+        .vethathiri-image {
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .vethathiri-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .vethathiri-text h3 {
+            color: #1a472a;
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+        }
+
+        .vethathiri-text p {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 1rem;
+        }
+
+        .learn-more-link {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.8rem 1.5rem;
+            background: linear-gradient(135deg, #1a472a 0%, #2d5a3d 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            font-weight: 500;
+        }
+
+        .learn-more-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(26, 71, 42, 0.3);
+        }
+
+        /* Services Section */
+        #services {
+            background: #f9f9f9;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        }
+
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-card h3 {
+            color: #1a472a;
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .service-card p {
+            color: #666;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Benefits Section */
+        #benefits {
+            background: white;
+        }
+
+        .benefits-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .benefit-item {
+            display: flex;
+            gap: 1rem;
+            align-items: flex-start;
+        }
+
+        .benefit-icon {
+            font-size: 1.5rem;
+            color: #64c896;
+            margin-top: 0.3rem;
+        }
+
+        .benefit-item h4 {
+            color: #1a472a;
+            margin-bottom: 0.3rem;
+            font-size: 1.1rem;
+        }
+
+        .benefit-item p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        /* Contact Section */
+        #contact {
+            background: linear-gradient(135deg, #1a472a 0%, #2d5a3d 100%);
+            color: white;
+        }
+
+        #contact h2 {
+            color: white;
+        }
+
+        #contact h2::after {
+            background: linear-gradient(90deg, white, #64c896);
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+
+        .contact-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+        }
+
+        .contact-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .contact-card a {
+            color: #64c896;
+            text-decoration: none;
+            word-break: break-all;
+            display: inline-block;
+        }
+
+        .contact-card a:hover {
+            text-decoration: underline;
+        }
+
+        .contact-info {
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        .map-embed {
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            border: none;
+            height: 300px;
+        }
+
+        /* Footer */
+        footer {
+            background: #0d2818;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #64c896;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Gallery Section */
+        #gallery {
+            background: #f9f9f9;
+        }
+
+        .gallery-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            margin-top: 2rem;
+        }
+
+        .gallery-image {
+            width: 100%;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-image:hover {
+            transform: scale(1.02);
+        }
+
+        .gallery-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        .gallery-text h3 {
+            font-size: 1.5rem;
+            color: #1a472a;
+            margin-bottom: 1rem;
+        }
+
+        .gallery-text p {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 1rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+            }
+
+            .hero-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+                text-align: center;
+            }
+
+            .hero-text {
+                text-align: center;
+            }
+
+            .hero-text h1 {
+                font-size: 2.2rem;
+            }
+
+            .profile-img {
+                max-width: 280px;
+            }
+
+            .about-content,
+            .contact-content,
+            .gallery-content,
+            .vethathiri-section {
+                grid-template-columns: 1fr;
+            }
+
+            section h2 {
+                font-size: 2rem;
+            }
+
+            .vethathiri-section {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Scrolling Tamil Banner -->
+    <div class="tamil-banner">
+        <div class="tamil-text-wrapper">
+            <div class="tamil-text-scroll">
+                <span>வாழ்க வளமுடன்</span>
+                <span>வாழ்க வளமுடன்</span>
+                <span>வாழ்க வளமுடன்</span>
+                <span>வாழ்க வளமுடன்</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">☮ Reiki & Yoga</div>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#credentials">Credentials</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-image">
+                <img src="Kamalesh_Kumar_photo.jpeg" alt="S Kamalesh Kumar - Reiki Healing & Yoga Practitioner"
+                    class="profile-img">
+            </div>
+            <div class="hero-text">
+                <div class="om-symbol">ॐ</div>
+                <h1>S Kamalesh Kumar</h1>
+                <p class="subtitle">Reiki Healing & Yoga Practitioner</p>
+                <p class="tagline">Certified Reiki Master - Level 1 & 2 | Vethathiri Yoga Specialist</p>
+                <div style="margin-top: 1.5rem;">
+                    <a href="https://maps.app.goo.gl/uMFsXLMbxpgcRmAh9" target="_blank" class="location-btn">
+                        📍 View Location
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2>About the Practitioner</h2>
+            <div class="about-content">
+                <div>
+                    <p>
+                        Welcome to a transformative healing journey. I am a certified Reiki practitioner with extensive
+                        training in energy healing and spiritual wellness.
+                    </p>
+                    <p>
+                        My practice combines traditional Reiki healing techniques with practical wisdom gained through
+                        personal experience and continuous learning.
+                    </p>
+                    <p>
+                        Each session is customized to address your unique needs, helping you achieve balance and harmony
+                        in mind, body, and spirit.
+                    </p>
+                </div>
+                <div class="about-image">ॐ</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Credentials Section -->
+    <section id="credentials">
+        <div class="container">
+            <h2>Qualifications & Training</h2>
+
+            <!-- Vethathiri Maharishi Section -->
+            <div class="vethathiri-section">
+                <div class="vethathiri-image">
+                    <img src="vedathirimaharishi.png" alt="Vethathiri Maharishi - Simplified Kundalini Yoga Master"
+                        loading="lazy">
+                </div>
+                <div class="vethathiri-text">
+                    <h3>🧘 Vethathiri Maharishi Training</h3>
+                    <p>
+                        Trained in Simplified Kundalini Yoga system of Vethathiri Maharishi - a comprehensive spiritual
+                        science
+                        that combines ancient wisdom with modern understanding.
+                    </p>
+                    <p>
+                        Vethathiri Maharishi's teachings emphasize self-realization through energy awakening and
+                        meditation techniques,
+                        which form an integral part of my healing practice.
+                    </p>
+                    <a href="https://www.vethathiri.edu.in/" target="_blank" class="learn-more-link">Learn more about
+                        Vethathiri Yoga →</a>
+                </div>
+            </div>
+
+            <h3 style="text-align: center; margin-top: 3rem; margin-bottom: 2rem; color: #1a472a;">Additional
+                Certifications</h3>
+
+            <div class="credentials-grid">
+                <div class="credential-card">
+                    <h3>🎓 Reiki Master</h3>
+                    <p>Certified Level 1 & 2 Reiki practitioner trained by a Reiki Grandmaster with proven expertise in
+                        energy healing.</p>
+                </div>
+                <div class="credential-card">
+                    <h3>🧘 Brahmagnyana Course</h3>
+                    <p>Completed advanced Brahmagnyana course from SKY Yoga, integrating spiritual knowledge with
+                        healing practices.</p>
+                </div>
+                <div class="credential-card">
+                    <h3>⚡ Energy Work Specialist</h3>
+                    <p>Specialized training in Reiki energy healing and aura cleansing with practical applications for
+                        holistic wellness.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <h2>Healing Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">✨</div>
+                    <h3>Reiki Energy Healing</h3>
+                    <p>Channeling universal life energy to promote healing, balance, and wellness across all aspects of
+                        your being.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🌟</div>
+                    <h3>Aura Cleansing</h3>
+                    <p>Purify and rejuvenate your energetic field to remove blockages and restore harmony in your energy
+                        body.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🧠</div>
+                    <h3>Emotional Balance</h3>
+                    <p>Release emotional instability and stress through targeted energy work designed for emotional
+                        wellness.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">☮️</div>
+                    <h3>Stress Relief</h3>
+                    <p>Find relief from stress and depression with holistic healing sessions that restore inner peace.
+                    </p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📚</div>
+                    <h3>Healing Guidance</h3>
+                    <p>Learn basic techniques and practical tips to continue your healing journey at home.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🌈</div>
+                    <h3>Spiritual Wellness</h3>
+                    <p>Non-religious, accessible healing available to anyone seeking balance and spiritual growth.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🧘</div>
+                    <h3>Simplified Kundalini Yoga</h3>
+                    <p>Learn Vethathiri Maharishi's Simplified Kundalini Yoga techniques for energy awakening, spiritual
+                        growth, and mental clarity.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💑</div>
+                    <h3>Relationship Counselling</h3>
+                    <p>Heal relationship conflicts, improve communication, and strengthen emotional bonds with holistic
+                        counselling support and energy alignment.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎓</div>
+                    <h3>Studies Counselling</h3>
+                    <p>Enhance focus, reduce academic stress, and unlock your learning potential through spiritual
+                        guidance and mental clarity techniques.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits">
+        <div class="container">
+            <h2>What You'll Experience</h2>
+            <div class="benefits-list">
+                <div class="benefit-item">
+                    <div class="benefit-icon">✓</div>
+                    <div>
+                        <h4>Healthy Body & Mind</h4>
+                        <p>Achieve physical wellness and mental clarity through balanced energy flow and holistic
+                            healing practices.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">✓</div>
+                    <div>
+                        <h4>Focused & Alert</h4>
+                        <p>Enhance concentration and mental sharpness with meditation and energy alignment techniques
+                            for better productivity.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">✓</div>
+                    <div>
+                        <h4>Emotional Stability</h4>
+                        <p>Release emotional blocks and achieve greater mental clarity and peace.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">✓</div>
+                    <div>
+                        <h4>Stress Relief</h4>
+                        <p>Find relief from stress, anxiety, and depression through gentle energy work.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">✓</div>
+                    <div>
+                        <h4>Aura Purification</h4>
+                        <p>Cleanse and rejuvenate your energetic field for improved overall wellness.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">✓</div>
+                    <div>
+                        <h4>Practical Techniques</h4>
+                        <p>Learn foundational methods and tips to support your ongoing healing journey.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">✓</div>
+                    <div>
+                        <h4>Non-Religious</h4>
+                        <p>Healing accessible to all, regardless of spiritual or religious background.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">✓</div>
+                    <div>
+                        <h4>Holistic Wellness</h4>
+                        <p>Experience balance across mind, body, and spirit through comprehensive healing.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <div class="contact-content">
+                <div class="contact-card">
+                    <h3>📱 Contact Information</h3>
+                    <div class="contact-info">
+                        <p style="margin-bottom: 1.5rem;"><strong>Phone:</strong><br>
+                            <a href="tel:+919597672228">+91 9597672228</a>
+                        </p>
+
+                        <p style="margin-bottom: 1.5rem;"><strong>WhatsApp / Telegram:</strong><br>
+                            <a href="https://wa.me/919597672228">WhatsApp</a> |
+                            <a href="https://t.me/kamaleshkumar">Telegram</a>
+                        </p>
+
+                        <p><strong>Location:</strong><br>Vellore, Tamil Nadu, India</p>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <h3>📍 Visit Us</h3>
+                    <p style="margin-bottom: 1rem;">Click below or scan QR code to view location:</p>
+                    <a href="https://maps.app.goo.gl/uMFsXLMbxpgcRmAh9" target="_blank"
+                        style="display: inline-block; padding: 0.8rem 1.5rem; background: #64c896; color: #1a472a; border-radius: 8px; text-decoration: none; font-weight: 500; margin-bottom: 1.5rem;">
+                        View on Google Maps
+                    </a>
+                    <div style="text-align: center;">
+                        <img src="location-qr-code.png" alt="Scan to view location on Google Maps"
+                            style="width: 150px; height: 150px; border-radius: 8px; background: white; padding: 8px;">
+                        <p style="font-size: 0.9rem; margin-top: 0.5rem; opacity: 0.9;">Scan QR code to view location
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Gallery Section -->
+    <section id="gallery">
+        <div class="container">
+            <h2>At Azhiyar Arivuthirukovil Temple</h2>
+            <div class="gallery-content">
+                <div class="gallery-image">
+                    <img src="kamalesh-Azhiyar.jpeg" alt="S Kamalesh Kumar at Azhiyar Arivuthirukovil Temple"
+                        loading="lazy">
+                </div>
+                <div class="gallery-text">
+                    <h3>Spiritual Connection & Energy Work</h3>
+                    <p>
+                        At the sacred Azhiyar Arivuthirukovil Temple, I connect deeply with spiritual energy and ancient
+                        healing traditions.
+                        This temple holds significant spiritual importance and serves as a source of inspiration for my
+                        healing practice.
+                    </p>
+                    <p>
+                        The divine energy and peaceful surroundings of this sacred space enhance my ability to channel
+                        healing energy
+                        for the benefit of all seekers on their wellness journey.
+                    </p>
+                    <p style="margin-top: 1.5rem; font-style: italic; color: #64c896;">
+                        "Spirituality flows through sacred spaces and connects us to our higher purpose."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 S Kamalesh Kumar - Reiki Healing & Yoga Practitioner. All rights reserved.</p>
+        <p style="margin-top: 0.5rem;">✨ Healing Energy & Spiritual Growth ✨</p>
+    </footer>
+</body>
+
+</html>
